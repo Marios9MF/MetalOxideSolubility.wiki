@@ -4,4 +4,5 @@ This repository contains a simple exercise on classifying Metal Oxides solubilit
 
 So here's the Wiki page, to understand how these are made as well in GitHub repositories.
 
+Apparently some python scripts also allow to convert github wikies into PDF. Now I understand how some nice looking manuals are made for software I have seen.
 
